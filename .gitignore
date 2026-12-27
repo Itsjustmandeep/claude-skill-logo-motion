@@ -1,0 +1,8 @@
+.DS_Store
+._*
+__pycache__/
+*.pyc
+*.aep
+*.mov
+*.mp4
+Adobe After Effects Auto-Save/
