@@ -73,9 +73,7 @@ python3 studio_lights.py /tmp/studio.png
 - Claude checks rendered frames, but cannot judge sound by ear. Listen before you publish.
 - The playbook was written from still frames and transcripts, so its easing notes are partly interpretation.
 
-## Credit
 
-The craft notes come from studying the public work of motion designer Akash Goel, [@motionbyakash](https://www.youtube.com/@motionbyakash). Watch his channel; it is excellent. This project is independent and is not affiliated with or endorsed by him, Adobe, Anthropic or any brand mentioned. It contains none of his videos, images or project files.
 
 ## License
 
