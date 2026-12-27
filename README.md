@@ -1,4 +1,4 @@
-# logo-motion
+# Claude Skill: Logo Motion (Logo Animation)
 
 A [Claude Code](https://claude.com/claude-code) skill that designs and builds logo animations in Adobe After Effects, from the first idea to a rendered video.
 
@@ -33,7 +33,8 @@ If scripts cannot write files, turn on **Allow Scripts to Write Files and Access
 ## Install
 
 ```bash
-git clone https://github.com/Itsjustmandeep/logo-motion.git ~/.claude/skills/logo-motion
+git clone https://github.com/Itsjustmandeep/claude-skill-logo-motion.git ~/.claude/skills/logo-motion
+chmod +x ~/.claude/skills/logo-motion/scripts/*.sh
 ```
 
 Start a new Claude Code session afterwards. To install for one project only, clone into `.claude/skills/logo-motion` inside that project.
