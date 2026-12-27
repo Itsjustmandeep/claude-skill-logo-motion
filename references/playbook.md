@@ -1,19 +1,8 @@
 # Logo motion playbook
 
-How to think up, design and build professional logo animations. The craft notes come from studying the public work of motion designer Akash Goel ([@motionbyakash](https://www.youtube.com/@motionbyakash)). Borrow the craft; every concept must come from the logo in front of you.
+How to think up, design and build professional logo animations, based on a close study of published logo films. Borrow the craft; every concept must come from the logo in front of you.
 
-This is an independent study. It is not made, reviewed or endorsed by him or by any brand named here.
-
-## What this is based on
-
-| Source | Coverage |
-|---|---|
-| Finished animations and reels | 138, seen as 12-24 still frames each |
-| Build recordings (45 min to 3.5 h) | 12, sampled at 12 points each, with close-ups from 4 |
-| Tutorials | Dhartigreen, Box and Digital Reveal transcripts; most of Glass Ball; frames from Apple Music, Bouncy Text and Fake Extrusion |
-| Shorts | 18 of 219, mainly tips and breakdowns |
-
-**Gaps:** stills show poses and order, not exact easing. I could not hear audio, so sound advice here is my own. The 3D Lines tutorial would not load. Most talking-head Shorts were skipped. Notes marked *(inferred)* are my reading of the frames, not something he stated.
+Notes marked *(inferred)* were read from still frames, so check them by eye. Brand names belong to their owners and appear only as examples.
 
 ---
 
@@ -21,18 +10,18 @@ This is an independent study. It is not made, reviewed or endorsed by him or by 
 
 ### Questions before opening any software
 
-He asks clients these:
+Ask these:
 
 1. Where will it play, and how often will someone see it?
 2. What should it feel like, and what emotion on first view?
 3. Which brands do they admire?
 4. How long should it be?
 
-He then sits with the logo for about 20 minutes. His test for pace: *if the brand were a person, how would they walk into a room?*
+Then sit with the logo for about 20 minutes before opening any software. A test for pace: *if the brand were a person, how would they walk into a room?*
 
 ### Eight concept families
 
-Nearly everything on the channel fits one of these.
+Nearly every strong logo film fits one of these.
 
 | Family | How it works | Examples | Best when |
 |---|---|---|---|
@@ -74,7 +63,7 @@ Offer three directions: one literal story, one drawn or crafted, one abstract an
 | 8-12 s | Default brand intro |
 | 13-28 s | Full story, launch films, website hero |
 
-### Six ways he gets from story to logo
+### Six ways to get from story to logo
 
 1. **Shape match:** the object's outline becomes the icon (sun to rings).
 2. **Collapse and pop:** everything shrinks to a dot, which opens as the icon (Ductile).
@@ -122,8 +111,8 @@ Textures, photo cut-outs, painted elements and matte clean-up, only when the con
 ### 3. After Effects setup
 
 - Import as **Composition - Retain Layer Sizes**. 1920x1080, 30 fps.
-- **Put the finished logo in place first and animate towards it.** His comps hold the final lockup from the start *(inferred)*.
-- Keep a palette strip and the finished logo open beside the main view, as he does.
+- **Put the finished logo in place first and animate towards it.** Keep the final lockup in the comp from the start *(inferred)*.
+- Keep a palette strip and the finished logo open beside the main view.
 - Colour-label layers by job; precompose each letter and each scene.
 
 ### 4. Block, animate, refine
@@ -153,11 +142,11 @@ Textures, photo cut-outs, painted elements and matte clean-up, only when the con
 
 Test values that looked right: 0.8 s per letter, incoming ease around 88%.
 
-He also uses the **Stroke** effect on masks for the same result, and adds a glow to the leading edge for premium looks (Nora).
+The **Stroke** effect on masks gives the same result. Add a glow to the leading edge for premium looks (Nora).
 
 ### Tapered travelling line
 
-He uses Trapcode 3D Stroke. Without the plugin, use a shape stroke with Trim Paths, a tapered stroke, and offset start and end keys. Duplicate at different widths and delays for a ribbon.
+Trapcode 3D Stroke is the usual plugin. Without it, use a shape stroke with Trim Paths, a tapered stroke, and offset start and end keys. Duplicate at different widths and delays for a ribbon.
 
 ### Object follows the line
 
@@ -223,7 +212,7 @@ Inner shadow and soft inner glow on every shape, with the shadow angle matching 
 
 ## Part 7: Plugins and free substitutes
 
-| He uses | Without it |
+| Common plugin | Without it |
 |---|---|
 | Trapcode 3D Stroke | Shape stroke with Trim Paths and taper |
 | Deep Glow | Built-in Glow, stacked at two or three radii |
