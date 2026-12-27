@@ -1,6 +1,6 @@
 ---
 name: logo-motion
-description: Design and build professional logo animations (logo stings, intros, reveals, brand openers) in Adobe After Effects with Illustrator and Photoshop, from concept to rendered video with sound. Use when someone shares a logo and asks to animate it, wants a logo reveal, intro, outro or motion identity, asks for concepts for a logo animation, wants work in the style of @motionbyakash, or says an existing logo animation looks cheap. Not for captions, talking-head edits or explainer videos.
+description: Design and build professional logo animations (logo stings, intros, reveals, brand openers) in Adobe After Effects with Illustrator and Photoshop, from concept to rendered video with sound. Use when someone shares a logo and asks to animate it, wants a logo reveal, intro, outro or motion identity, asks for concepts for a logo animation, or says an existing logo animation looks cheap. Not for captions, talking-head edits or explainer videos.
 ---
 
 # Logo motion
